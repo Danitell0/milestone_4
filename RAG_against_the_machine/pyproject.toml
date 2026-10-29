@@ -1,0 +1,30 @@
+[project]
+name = "rag-against-the-machine"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Daniel Filipe Moreira Fernandes", email = "danmorei@student.codam.nl" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "fire>=0.7.1",
+    "nltk>=3.10.4",
+    "pydantic>=2.0",
+    "torch>=2.14.1",
+    "tqdm>=4.70.1",
+    "transformers>=5.20.2",
+]
+
+[dependency-groups]
+dev = [
+    "flake8>=7.0",
+    "mypy>=1.10",
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.mypy]
+exclude = ['^\.venv/', 'data/raw']
