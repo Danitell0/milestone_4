@@ -19,7 +19,7 @@ MYPY_FLAGS	:= --warn-return-any \
 
 ARGS		?=
 
-.PHONY: help install run debug lint lint-strict clean
+.PHONY: help install run debug lint lint-strict clean fclean
 
 # Commands --------------------
 
@@ -63,3 +63,6 @@ clean:
 		| xargs -0 -r rm -f
 	@rm -rf .mypy_cache .pytest_cache .ruff_cache
 
+fclean:
+	@echo "$(RED)Removing virtual environment$(RESET)"
+	@rm -rf .venv
